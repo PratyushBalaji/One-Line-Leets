@@ -65,3 +65,4 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [3702](codes/3702.py) | <= 2.7              | `reduce()` | `functools`  |
 | [3903](codes/3903.py) | <= 2.7              | `reduce()` | `functools`  |
 | [3904](codes/3904.py) | <= 2.7              | `reduce()` | `functools`  |
+| [3968](codes/3968.py) | <= 2.7              | `reduce()` | `functools`  |
