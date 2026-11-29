@@ -44,6 +44,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [2248](codes/2248.py) | <= 2.7              | `reduce()` | `functools`  |
 | [2284](codes/2284.py) | <= 2.7              | `reduce()` | `functools`  |
 | [2295](codes/2295.py) | <= 2.7              | `reduce()` | `functools`  |
+| [2390](codes/2390.py) | <= 2.7              | `reduce()` | `functools`  |
 | [2527](codes/2527.py) | <= 2.7              | `reduce()` | `functools`  |
 | [2559](codes/2559.py) | >= 3.2              | `accumulate()` | No Alternative  |
 | [2574](codes/2574.py) | >= 3.2              | `accumulate()` | No Alternative  |
