@@ -18,6 +18,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [0268](codes/0268.py) | <= 2.7              | `reduce()` | `functools`  |
 | [0389](codes/0389.py) | <= 2.7              | `reduce()` | `functools`  |
 | [0397](codes/0397.py) | <= 2.7              | `reduce()` | `functools`  |
+| [0400](codes/0400.py) | <= 2.7              | `reduce()` | `functools`  |
 | [0495](codes/0495.py) | <= 2.7              | `reduce()` | `functools`  |
 | [0554](codes/0554.py) | >= 3.4              | `accumulate()` and `max()` default argument | Alternative Solutions Included |
 | [0639](codes/0639.py) | <= 2.7              | `reduce()` | `functools`  |
