@@ -35,6 +35,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [1486](codes/1486.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1525](codes/1525.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1710](codes/1710.py) | >= 3.2              | `accumulate()` | No Alternative  |
+| [1759](codes/1759.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1807](codes/1807.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1817](codes/1817.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1833](codes/1833.py) | <= 2.7              | `reduce()` and tuple unpacking in lambda | `functools` and index tuple inside lambda or unpack with `:=` |
