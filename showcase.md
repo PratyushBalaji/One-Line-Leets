@@ -13,15 +13,27 @@ Yes, the code logic itself could be made longer (or *shorter?*) to artificially 
 `return n-1`
 
 ### Longest Solution : 
-[#2732](https://leetcode.com/problems/find-a-good-subset-of-the-matrix/) `goodSubsetofBinaryMatrix(self, g)` : 232 Characters
+[#1201](https://leetcode.com/problems/ugly-number-iii/) `nthUglyNumber(self, n, a, b, c)` : 368 Characters
 
-`return(lambda d:(lambda v,k,l:next((sorted([v[i],v[j]])for i in range(l-1)for j in range(i+1,l)if k[i]&k[j]==0),[0]if k[0]==0 else[]))(d.values(),d.keys(),len(d)))({sum(i<<x for x,i in enumerate(j[::-1])):y for y,j in enumerate(g)})`
+`return(lambda t:(lambda s:reduce(lambda(l,r),y:(s.append(0),(lambda m:(l,m)if t(m)>=n else(m+1,r))((l+r)//2))[1]if l<r else(l,r),s,(0,min(a,b,c)*n)))([0]))((lambda g:(lambda h:(lambda d,e,i,j:(lambda x:x//a+x//b+x//c-x//d-x//e-x//i+x//j))(h(a,b),h(a,c),h(b,c),h(h(a,b),c)))(lambda a,b:a//g(a,b)*b))((lambda f:f(f))(lambda f:lambda a,b:f(f)(b,a%b)if b else abs(a))))[0]`
 
-Beats 100% in memory!
+Beats 100% in runtime and memory!
 
 ---
 
 ## Solutions I find interesting :
+
+### Problem [#1201](https://leetcode.com/problems/ugly-number-iii/) - Ugly Number III
+
+This one combines inclusion-exclusion, binary search, Euclid's algorithm, anonymous recursion through a U-combinator, and a fold that dynamically extends its input list to emulate a while loop. All to remain a single expression.
+
+The algorithm counts how many numbers up to a candidate are divisible by `a`, `b`, or `c`, then binary searches for the first candidate whose count reaches `n`. The interesting part is fitting that into one expression: a self-application combinator gives the GCD lambda a way to recurse, nested lambdas bind the LCMs and counting function, and `reduce()` carries the binary search bounds through a list that grows whenever another iteration is needed.
+
+So the fold's input doesn't contain the numbers we're searching through. It starts as `[0]`, and its entries are just permission to run another iteration! Once the bounds meet, it stops appending and the fold ends. 
+
+Somehow this beats 100% in both runtime and memory, and takes the longest-solution crown at 368 characters after normalisation.
+
+The [explanation](./explanations/1201.md) builds it up from the imperative binary search and walks through how each part ends up inside the final expression.
 
 ### Problem [#0091](https://leetcode.com/problems/decode-ways/) - Decode Ways
 
