@@ -26,6 +26,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [0898](codes/0898.py) | <= 2.7              | `reduce()` | `functools`  |
 | [0922](codes/0922.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1018](codes/1018.py) | >= 3.2              | `accumulate()` | Alternative Solutions Included |
+| [1201](codes/1201.py) | <= 2.7              | `reduce()` and tuple unpacking in lambda | `functools` and index tuple inside lambda or unpack with `:=` |
 | [1221](codes/1221.py) | >= 3.2              | `accumulate()` | No Alternative  |
 | [1253](codes/1253.py) | <= 2.7              | `zip()` returns a list | Wrap `zip()` with `list()` in Python 3 |
 | [1281](codes/1281.py) | <= 2.7              | `reduce()` | `functools`  |
