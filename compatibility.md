@@ -30,6 +30,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [1221](codes/1221.py) | >= 3.2              | `accumulate()` | No Alternative  |
 | [1253](codes/1253.py) | <= 2.7              | `zip()` returns a list | Wrap `zip()` with `list()` in Python 3 |
 | [1281](codes/1281.py) | <= 2.7              | `reduce()` | `functools`  |
+| [1338](codes/1338.py) | >= 3.2              | `accumulate()` | No Alternative  |
 | [1409](codes/1409.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1423](codes/1423.py) | >= 3.8              | `:=`       | No Alternative |
 | [1441](codes/1441.py) | <= 2.7              | `reduce()` | `functools`  |
