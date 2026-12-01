@@ -34,6 +34,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [1423](codes/1423.py) | >= 3.8              | `:=`       | No Alternative |
 | [1441](codes/1441.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1442](codes/1442.py) | <= 2.7              | `reduce()` | `functools`  |
+| [1481](codes/1481.py) | >= 3.2              | `accumulate()` | No Alternative  |
 | [1486](codes/1486.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1513](codes/1513.py) | <= 2.7              | `reduce()` | `functools`  |
 | [1525](codes/1525.py) | <= 2.7              | `reduce()` | `functools`  |
