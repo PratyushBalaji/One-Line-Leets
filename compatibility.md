@@ -70,6 +70,7 @@ Programs that use version-specific syntax will likely have a comment in the solu
 | [3181](codes/3181.py) | <= 2.7              | `reduce()` | `functools`  |
 | [3304](codes/3304.py) | >= 3.8              | `:=`       | No Alternative |
 | [3335](codes/3335.py) | <= 2.7              | `reduce()` | `functools`  |
+| [3364](codes/3364.py) | >= 3.4              | `accumulate()` and `min()` default argument | No Alternative  |
 | [3622](codes/3622.py) | <= 2.7              | `reduce()` | `functools`  |
 | [3644](codes/3644.py) | <= 2.7              | `reduce()` | `functools`  |
 | [3688](codes/3688.py) | <= 2.7              | `reduce()` | `functools`  |
